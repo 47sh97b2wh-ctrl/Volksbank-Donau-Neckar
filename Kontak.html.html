@@ -1,0 +1,58 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt – Volksbank Info</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Volksbank <span>Info</span></h1>
+        <p>Kontakt – nur für Rückfragen zur Website selbst</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Startseite</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+
+    <main>
+        <div class="hinweis">
+            <strong>Wichtiger Hinweis:</strong> Über dieses Formular werden <strong>keine Bankgeschäfte</strong> abgewickelt. 
+            Bei Problemen mit Ihrem Konto wenden Sie sich direkt an Ihre Volksbank-Filiale.
+        </div>
+
+        <section>
+            <h2>Kontaktieren Sie uns</h2>
+            <p>Sie haben eine Frage zur Website selbst? Schreiben Sie uns:</p>
+
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Ihre E-Mail-Adresse:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="nachricht">Nachricht (keine Bankdaten):</label>
+                <textarea id="nachricht" name="message" rows="5" required></textarea>
+
+                <button type="submit">Abschicken</button>
+            </form>
+
+            <p><small>Hinweis: Dies ist ein Demo-Formular. Um eingehende Nachrichten zu empfangen, müssen Sie das Formular mit einem Backend (z.B. Formspree, PHP, Netlify Forms) verbinden.</small></p>
+        </section>
+
+        <section>
+            <h3>Alternativer Kontakt</h3>
+            <p>Sie können uns auch direkt per E-Mail erreichen:<br>
+            <strong>info@ihre-domain.de</strong></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Unabhängiges Informationsprojekt – Keine Verbindung zur Volksbank eG</p>
+        <p><small>Diese Website verwendet keine Cookies oder Tracker.</small></p>
+    </footer>
+</body>
+</html>
